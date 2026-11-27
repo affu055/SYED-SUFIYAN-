@@ -21,9 +21,6 @@ About Me
 - C Programming
 - Java
 - Python
-- HTML
-- CSS
-- JavaScript
 - Git & GitHub
 
  Currently Learning
